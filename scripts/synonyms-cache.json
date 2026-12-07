@@ -208,6 +208,9 @@
     "export",
     "exportation"
   ],
+  "label": [
+    "label"
+  ],
   "phone": [
     "earphone",
     "earpiece",
@@ -215,9 +218,6 @@
     "phone",
     "sound",
     "telephone"
-  ],
-  "label": [
-    "label"
   ],
   "save": [
     "save"
@@ -756,8 +756,8 @@
     "organiser",
     "arranger"
   ],
-  "gmail storage cleanup": [],
   "gmail labels vs categories": [],
+  "gmail storage cleanup": [],
   "ai": [
     "ai"
   ],
