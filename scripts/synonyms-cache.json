@@ -93,8 +93,8 @@
   "—": [],
   "+": [],
   "template|free": [],
-  "guide)": [],
   "guide:": [],
+  "guide)": [],
   "redirecting...": [],
   "backup,": [],
   "email:": [],
@@ -208,9 +208,6 @@
     "export",
     "exportation"
   ],
-  "label": [
-    "label"
-  ],
   "phone": [
     "earphone",
     "earpiece",
@@ -218,6 +215,9 @@
     "phone",
     "sound",
     "telephone"
+  ],
+  "label": [
+    "label"
   ],
   "save": [
     "save"
@@ -660,10 +660,10 @@
     "check",
     "substantiation"
   ],
-  "gmail templates": [],
-  "gmail shortcuts": [],
-  "gmail tips": [],
   "gmail filters": [],
+  "gmail templates": [],
+  "gmail tips": [],
+  "gmail shortcuts": [],
   "interviews": [],
   "format)": [],
   "seating": [
@@ -756,8 +756,8 @@
     "organiser",
     "arranger"
   ],
-  "gmail labels vs categories": [],
   "gmail storage cleanup": [],
+  "gmail labels vs categories": [],
   "ai": [
     "ai"
   ],
