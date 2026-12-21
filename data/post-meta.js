@@ -8,8 +8,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/affiliate-disclosure-statement-template.html",
     "datePublished": "2025-08-10T00:00:00.000Z",
     "dateModified": "2025-08-10T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:19.227Z",
-    "sourceLastModified": 1797756559227.1428
+    "timestamp": "2026-12-21T09:51:09.619Z",
+    "sourceLastModified": 1797846669619.0278
   },
   "best-docs-resume-templates-that-get-you-hired": {
     "title": "Best Free Google Docs Resume Templates (2025) — ATS-Friendly",
@@ -19,8 +19,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/best-docs-resume-templates-that-get-you-hired.html",
     "datePublished": "2025-08-10T00:00:00.000Z",
     "dateModified": "2025-08-10T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:21.183Z",
-    "sourceLastModified": 1797756561183.0132
+    "timestamp": "2026-12-21T09:51:12.134Z",
+    "sourceLastModified": 1797846672134.9812
   },
   "create-an-ats-friendly-resume-on-google-docs": {
     "title": "How to create an ATS-friendly resume in Google Docs",
@@ -30,8 +30,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/create-an-ats-friendly-resume-on-google-docs.html",
     "datePublished": "2025-08-10T00:00:00.000Z",
     "dateModified": "2025-08-10T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:26.137Z",
-    "sourceLastModified": 1797756566137.7544
+    "timestamp": "2026-12-21T09:51:18.256Z",
+    "sourceLastModified": 1797846678256.9573
   },
   "modern-resume-templates-google-docs-get-jobs": {
     "title": "Modern, ATS-Friendly Google Docs Resume Templates That Get Interviews",
@@ -41,8 +41,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/modern-resume-templates-google-docs-get-jobs.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:09.335Z",
-    "sourceLastModified": 1797756609335.4634
+    "timestamp": "2026-12-21T09:52:07.972Z",
+    "sourceLastModified": 1797846727972.4104
   },
   "google-docs-resume-template-fresh-graduates": {
     "title": "Fresh Graduate Resume Template | Free Google Docs",
@@ -52,8 +52,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/google-docs-resume-template-fresh-graduates.html",
     "datePublished": "2025-08-11T00:00:00.000Z",
     "dateModified": "2025-08-11T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:59.160Z",
-    "sourceLastModified": 1797756599160.9785
+    "timestamp": "2026-12-21T09:51:56.803Z",
+    "sourceLastModified": 1797846716803.513
   },
   "one-page-resume-template-google-docs-free-download": {
     "title": "One-Page Resume Template in Google Docs (Free Download)",
@@ -63,8 +63,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/one-page-resume-template-google-docs-free-download.html",
     "datePublished": "2025-08-12T00:00:00.000Z",
     "dateModified": "2025-08-12T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:10.148Z",
-    "sourceLastModified": 1797756610148.4263
+    "timestamp": "2026-12-21T09:52:08.852Z",
+    "sourceLastModified": 1797846728852.4011
   },
   "minimalist-docs-resume-template-free-ats-friendly": {
     "title": "Best Minimalist Google Docs Resume Template|Free & ATS-Friendly",
@@ -74,8 +74,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/minimalist-docs-resume-template-free-ats-friendly.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:08.563Z",
-    "sourceLastModified": 1797756608563.499
+    "timestamp": "2026-12-21T09:52:07.122Z",
+    "sourceLastModified": 1797846727122.4192
   },
   "creative-graphic-designer-resume-google-docs": {
     "title": "Creative Resume Template for Graphic Designers | Google Docs Free",
@@ -85,8 +85,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/creative-graphic-designer-resume-google-docs.html",
     "datePublished": "2025-08-11T00:00:00.000Z",
     "dateModified": "2025-08-11T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:28.218Z",
-    "sourceLastModified": 1797756568218.7578
+    "timestamp": "2026-12-21T09:51:20.825Z",
+    "sourceLastModified": 1797846680825.8735
   },
   "remote-job-resume-template-google-docs": {
     "title": "Remote Resume Template in Google Docs | Free & Editable",
@@ -96,8 +96,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/remote-job-resume-template-google-docs.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:15.829Z",
-    "sourceLastModified": 1797756615829.1663
+    "timestamp": "2026-12-21T09:52:15.130Z",
+    "sourceLastModified": 1797846735130.3372
   },
   "free-google-docs-resume-career-changers": {
     "title": "Free Google Docs resume for career changers",
@@ -107,8 +107,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/free-google-docs-resume-career-changers.html",
     "datePublished": "2025-08-12T00:00:00.000Z",
     "dateModified": "2025-08-12T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:35.645Z",
-    "sourceLastModified": 1797756575645.385
+    "timestamp": "2026-12-21T09:51:29.519Z",
+    "sourceLastModified": 1797846689519.7932
   },
   "cover-letter-template-matching-resume": {
     "title": "Cover Letter & Resume Templates in Google Docs | Free Matching",
@@ -118,8 +118,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/cover-letter-template-matching-resume.html",
     "datePublished": "2025-08-11T00:00:00.000Z",
     "dateModified": "2025-08-11T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:25.336Z",
-    "sourceLastModified": 1797756565336.753
+    "timestamp": "2026-12-21T09:51:17.270Z",
+    "sourceLastModified": 1797846677270.9556
   },
   "invoice-docs-templates-for-freelancers": {
     "title": "Free Google Docs Invoice Templates for Freelancers",
@@ -129,8 +129,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/invoice-docs-templates-for-freelancers.html",
     "datePublished": "2025-08-13T00:00:00.000Z",
     "dateModified": "2025-08-13T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:05.584Z",
-    "sourceLastModified": 1797756605584.6377
+    "timestamp": "2026-12-21T09:52:03.808Z",
+    "sourceLastModified": 1797846723808.4492
   },
   "professional-invoice-using-google-docs": {
     "title": "How to Create a Professional Invoice Using Google Docs",
@@ -140,8 +140,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/professional-invoice-using-google-docs.html",
     "datePublished": "2025-08-13T00:00:00.000Z",
     "dateModified": "2025-08-13T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:11.797Z",
-    "sourceLastModified": 1797756611797.3508
+    "timestamp": "2026-12-21T09:52:10.684Z",
+    "sourceLastModified": 1797846730684.3818
   },
   "proposal-template-google-docs-for-small-businesses": {
     "title": "Proposal Template for Small Business in Google Docs|Free",
@@ -151,8 +151,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/proposal-template-google-docs-for-small-businesses.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:12.699Z",
-    "sourceLastModified": 1797756612699.3096
+    "timestamp": "2026-12-21T09:52:11.693Z",
+    "sourceLastModified": 1797846731693.371
   },
   "business-letter-template-google-docs-formal-format": {
     "title": "Business Letter Template Google Docs (Formal Format)",
@@ -162,8 +162,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/business-letter-template-google-docs-formal-format.html",
     "datePublished": "2025-08-14T00:00:00.000Z",
     "dateModified": "2025-08-14T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:22.819Z",
-    "sourceLastModified": 1797756562819.7488
+    "timestamp": "2026-12-21T09:51:14.174Z",
+    "sourceLastModified": 1797846674174.951
   },
   "meeting-minutes-template-google-docs-free": {
     "title": "Meeting Minutes Template Google Docs (Free)",
@@ -173,8 +173,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/meeting-minutes-template-google-docs-free.html",
     "datePublished": "2025-08-14T00:00:00.000Z",
     "dateModified": "2025-08-14T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:07.790Z",
-    "sourceLastModified": 1797756607790.5352
+    "timestamp": "2026-12-21T09:52:06.278Z",
+    "sourceLastModified": 1797846726278.427
   },
   "timesheet-template-google-docs.html\ntimesheet-template-google-docs": {
     "title": "Timesheet Template Google Docs | Free & Printable for Employees",
@@ -184,8 +184,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/timesheet-template-google-docs.html\ntimesheet-template-google-docs.html",
     "datePublished": "2025-08-14T00:00:00.000Z",
     "dateModified": "2025-08-14T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:21.112Z",
-    "sourceLastModified": 1797756621112.9553
+    "timestamp": "2026-12-21T09:52:20.960Z",
+    "sourceLastModified": 1797846740960.2837
   },
   "letterhead-in-google-docs": {
     "title": "How to Make a Letterhead in Google Docs",
@@ -195,8 +195,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/letterhead-in-google-docs.html",
     "datePublished": "2025-08-15T00:00:00.000Z",
     "dateModified": "2025-08-15T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:06.236Z",
-    "sourceLastModified": 1797756606236.6074
+    "timestamp": "2026-12-21T09:52:04.541Z",
+    "sourceLastModified": 1797846724541.4426
   },
   "purchase-order-templates-google-docs": {
     "title": "Purchase Order Template for Small Stores | Free Google Docs",
@@ -206,8 +206,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/purchase-order-templates-google-docs.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:14.310Z",
-    "sourceLastModified": 1797756614310.2358
+    "timestamp": "2026-12-21T09:52:13.490Z",
+    "sourceLastModified": 1797846733490.3525
   },
   "delivery-note-template-google-docs-free-printable": {
     "title": "Delivery Note Template in Google Docs | Free & Printable",
@@ -217,8 +217,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/delivery-note-template-google-docs-free-printable.html",
     "datePublished": "2025-08-17T00:00:00.000Z",
     "dateModified": "2025-08-17T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:30.824Z",
-    "sourceLastModified": 1797756570824.3772
+    "timestamp": "2026-12-21T09:51:23.909Z",
+    "sourceLastModified": 1797846683909.8784
   },
   "sales-contract-template-free-editable-google-docs": {
     "title": "Sales Contract Template — Free, Editable Google Docs (Pro Legal Layout)",
@@ -228,8 +228,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/sales-contract-template-free-editable-google-docs.html",
     "datePublished": "2025-08-18T00:00:00.000Z",
     "dateModified": "2025-08-18T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:16.963Z",
-    "sourceLastModified": 1797756616963.1147
+    "timestamp": "2026-12-21T09:52:16.365Z",
+    "sourceLastModified": 1797846736365.326
   },
   "student-planner-template-google-docs": {
     "title": "Student Planner Template in Google Docs | Free & Printable",
@@ -239,8 +239,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/student-planner-template-google-docs.html",
     "datePublished": "2025-08-19T00:00:00.000Z",
     "dateModified": "2025-08-19T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:18.920Z",
-    "sourceLastModified": 1797756618920.0396
+    "timestamp": "2026-12-21T09:52:18.527Z",
+    "sourceLastModified": 1797846738527.3062
   },
   "classroom-seating-chart-google-docs-template": {
     "title": "Classroom seating chart Google Docs template",
@@ -250,8 +250,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/classroom-seating-chart-google-docs-template.html",
     "datePublished": "2025-08-19T00:00:00.000Z",
     "dateModified": "2025-08-19T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:24.106Z",
-    "sourceLastModified": 1797756564106.751
+    "timestamp": "2026-12-21T09:51:15.706Z",
+    "sourceLastModified": 1797846675706.9531
   },
   "editable-class-schedule-google-docs": {
     "title": "Editable Class Schedule in Google Docs (Step-by-Step + Free Options)",
@@ -261,8 +261,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/editable-class-schedule-google-docs.html",
     "datePublished": "2025-08-20T00:00:00.000Z",
     "dateModified": "2025-08-20T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:31.478Z",
-    "sourceLastModified": 1797756571478.3782
+    "timestamp": "2026-12-21T09:51:24.640Z",
+    "sourceLastModified": 1797846684640.8796
   },
   "homework-planner-google-docs": {
     "title": "Google Docs Homework Organizer | Free Student Planner Template",
@@ -272,8 +272,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/homework-planner-google-docs.html",
     "datePublished": "2025-08-20T00:00:00.000Z",
     "dateModified": "2025-08-20T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:04.269Z",
-    "sourceLastModified": 1797756604269.699
+    "timestamp": "2026-12-21T09:52:02.479Z",
+    "sourceLastModified": 1797846722479.4612
   },
   "Google-Docs-Student-Planner-Template": {
     "title": "Redirecting...",
@@ -296,8 +296,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/syllabus-template-for-college-professors-google-docs-free.html",
     "datePublished": "2025-08-22T00:00:00.000Z",
     "dateModified": "2025-08-22T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:20.331Z",
-    "sourceLastModified": 1797756620331.9854
+    "timestamp": "2026-12-21T09:52:20.098Z",
+    "sourceLastModified": 1797846740098.2917
   },
   "parent-teacher-conference-form-google-docs": {
     "title": "Parent-Teacher Conference Form Template (Free, Editable & Printable)",
@@ -307,8 +307,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/parent-teacher-conference-form-google-docs.html",
     "datePublished": "2025-08-22T00:00:00.000Z",
     "dateModified": "2025-08-22T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:11.042Z",
-    "sourceLastModified": 1797756611042.3853
+    "timestamp": "2026-12-21T09:52:09.850Z",
+    "sourceLastModified": 1797846729850.3906
   },
   "student-progress-report-template-google-docs": {
     "title": "Progress Report Template for Students | Free Google Docs",
@@ -318,8 +318,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/student-progress-report-template-google-docs.html",
     "datePublished": "2025-08-22T00:00:00.000Z",
     "dateModified": "2025-08-22T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:19.632Z",
-    "sourceLastModified": 1797756619632.0122
+    "timestamp": "2026-12-21T09:52:19.318Z",
+    "sourceLastModified": 1797846739318.2988
   },
   "daily-attendance-sheet-teachers-google-docs": {
     "title": "Daily Attendance Sheet for Teachers | Free Google Docs",
@@ -329,8 +329,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/daily-attendance-sheet-teachers-google-docs.html",
     "datePublished": "2025-08-27T00:00:00.000Z",
     "dateModified": "2025-08-27T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:30.023Z",
-    "sourceLastModified": 1797756570023.3757
+    "timestamp": "2026-12-21T09:51:22.960Z",
+    "sourceLastModified": 1797846682960.877
   },
   "google-docs-guide": {
     "title": "Google Docs: The Complete Guide to Create, Edit, and Share Like a Pro",
@@ -340,8 +340,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/google-docs-guide.html",
     "datePublished": "2025-08-28T00:00:00.000Z",
     "dateModified": "2025-08-28T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:58.547Z",
-    "sourceLastModified": 1797756598547.0068
+    "timestamp": "2026-12-21T09:51:56.129Z",
+    "sourceLastModified": 1797846716129.5193
   },
   "google-sheets-guide": {
     "title": "Google Sheets Guide | Sign In, Use Templates & Build Dashboards",
@@ -351,8 +351,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/google-sheets-guide.html",
     "datePublished": "2025-08-28T00:00:00.000Z",
     "dateModified": "2025-08-28T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:02.576Z",
-    "sourceLastModified": 1797756602576.7947
+    "timestamp": "2026-12-21T09:52:00.763Z",
+    "sourceLastModified": 1797846720763.4766
   },
   "google-drive-guide": {
     "title": "Google Drive Guide 2025: Master Cloud Storage and Collaboration",
@@ -362,8 +362,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/google-drive-guide.html",
     "datePublished": "2025-09-11T00:00:00.000Z",
     "dateModified": "2025-09-11T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:01.477Z",
-    "sourceLastModified": 1797756601477.8623
+    "timestamp": "2026-12-21T09:51:59.406Z",
+    "sourceLastModified": 1797846719406.4888
   },
   "gmail-guide": {
     "title": "Gmail 2025 Mastery Guide: AI Tools, Security & Productivity Hacks",
@@ -373,8 +373,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-guide.html",
     "datePublished": "2025-09-10T00:00:00.000Z",
     "dateModified": "2025-10-14T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:43.703Z",
-    "sourceLastModified": 1797756583703.926
+    "timestamp": "2026-12-21T09:51:38.876Z",
+    "sourceLastModified": 1797846698876.678
   },
   "gmail-passkeys-guide": {
     "title": "How to Use Gmail Passkeys (2025 Security Guide)",
@@ -384,8 +384,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-passkeys-guide.html",
     "datePublished": "2025-10-12T00:00:00.000Z",
     "dateModified": "2025-08-29T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:48.776Z",
-    "sourceLastModified": 1797756588776.4556
+    "timestamp": "2026-12-21T09:51:44.846Z",
+    "sourceLastModified": 1797846704846.6235
   },
   "gmail-tips-and-tricks": {
     "title": "Top 25 Gmail Tips & Tricks You Didn’t Know",
@@ -395,8 +395,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-tips-and-tricks.html",
     "datePublished": "2025-08-29T00:00:00.000Z",
     "dateModified": "2025-08-29T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:55.705Z",
-    "sourceLastModified": 1797756595705.1384
+    "timestamp": "2026-12-21T09:51:52.957Z",
+    "sourceLastModified": 1797846712957.5486
   },
   "gmail-not-receiving-emails-fix": {
     "title": "How to Fix Gmail Not Receiving Emails |Complete 2025 Guide",
@@ -405,9 +405,9 @@ let postMetadata = {
     "ogImage": "https://read.maxclickempire.com/assets/og-image.jpg",
     "canonical": "https://read.maxclickempire.com/posts/gmail-not-receiving-emails-fix.html",
     "datePublished": "2025-08-29T21:37:37.412Z",
-    "dateModified": "2026-12-20T08:49:13.386Z",
-    "timestamp": "2026-12-20T08:49:47.308Z",
-    "sourceLastModified": 1797756587308.5225
+    "dateModified": "2026-12-21T09:51:02.698Z",
+    "timestamp": "2026-12-21T09:51:43.146Z",
+    "sourceLastModified": 1797846703146.6392
   },
   "ultimate-google-docs-productivity-guide": {
     "title": "Google Docs Productivity Guide | 50+ Hacks, AI Templates & Shortcuts",
@@ -417,8 +417,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/ultimate-google-docs-productivity-guide.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:22.230Z",
-    "sourceLastModified": 1797756622230.9045
+    "timestamp": "2026-12-21T09:52:22.204Z",
+    "sourceLastModified": 1797846742204.2725
   },
   "create-gmail-account-step-by-step-guide": {
     "title": "How to Create a Gmail Account: Step-by-Step Guide",
@@ -428,8 +428,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/create-gmail-account-step-by-step-guide.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:26.863Z",
-    "sourceLastModified": 1797756566863.7556
+    "timestamp": "2026-12-21T09:51:19.154Z",
+    "sourceLastModified": 1797846679154.9585
   },
   "sign-in-to-gmail-complete-login-guide-desktop-mobile": {
     "title": "How to Sign In to Gmail | Complete Login Guide (Desktop & Mobile)",
@@ -439,8 +439,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/sign-in-to-gmail-complete-login-guide-desktop-mobile.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:18.299Z",
-    "sourceLastModified": 1797756618299.0632
+    "timestamp": "2026-12-21T09:52:17.840Z",
+    "sourceLastModified": 1797846737840.3123
   },
   "recover-gmail-password-without-phone-or-email": {
     "title": "Recover Gmail Password Without Phone or Email | 2025 Guide",
@@ -450,8 +450,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/recover-gmail-password-without-phone-or-email.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:14.968Z",
-    "sourceLastModified": 1797756614968.2056
+    "timestamp": "2026-12-21T09:52:14.222Z",
+    "sourceLastModified": 1797846734222.3457
   },
   "protect-gmail-from-hackers-phishing": {
     "title": "How to Protect Gmail from Hackers & Phishing | 2025 Guide",
@@ -461,8 +461,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/protect-gmail-from-hackers-phishing.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:13.591Z",
-    "sourceLastModified": 1797756613591.2686
+    "timestamp": "2026-12-21T09:52:12.692Z",
+    "sourceLastModified": 1797846732692.3606
   },
   "enable-2-step-verification-gmail": {
     "title": "How to Enable 2-Step Verification on Gmail | 2025 Guide",
@@ -472,8 +472,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/enable-2-step-verification-gmail.html",
     "datePublished": "2025-08-30T00:00:00.000Z",
     "dateModified": "2025-08-30T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:32.091Z",
-    "sourceLastModified": 1797756572091.3792
+    "timestamp": "2026-12-21T09:51:25.343Z",
+    "sourceLastModified": 1797846685343.8806
   },
   "gmail-learn-shortcuts": {
     "title": "Learn Gmail Shortcuts Fast: Cut Your Inbox Time by 50% Today",
@@ -483,8 +483,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-learn-shortcuts.html",
     "datePublished": "2025-08-31T00:00:00.000Z",
     "dateModified": "2025-08-31T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:46.022Z",
-    "sourceLastModified": 1797756586022.581
+    "timestamp": "2026-12-21T09:51:41.623Z",
+    "sourceLastModified": 1797846701623.653
   },
   "schedule-emails-gmail": {
     "title": "How to Schedule Emails in Gmail Today: Learn, Set, and Automate Send Later",
@@ -494,8 +494,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/schedule-emails-gmail.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:17.470Z",
-    "sourceLastModified": 1797756617470.0952
+    "timestamp": "2026-12-21T09:52:16.932Z",
+    "sourceLastModified": 1797846736932.3208
   },
   "gmail-undo-recall-email": {
     "title": "Undo or Recall Sent Email in Gmail — Stop Mistakes Fast Today",
@@ -505,8 +505,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-undo-recall-email.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:57.069Z",
-    "sourceLastModified": 1797756597069.0752
+    "timestamp": "2026-12-21T09:51:54.473Z",
+    "sourceLastModified": 1797846714473.5344
   },
   "gmail-delete-account": {
     "title": "Delete Your Gmail Account Safely: Backup, Remove, and Recover Today",
@@ -516,8 +516,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-delete-account.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:39.007Z",
-    "sourceLastModified": 1797756579007.9795
+    "timestamp": "2026-12-21T09:51:33.387Z",
+    "sourceLastModified": 1797846693387.7942
   },
   "gmail-delete-all-emails": {
     "title": "Delete All Emails in Gmail Now — Fast & Safe Guide (2025 Steps)",
@@ -527,8 +527,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-delete-all-emails.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:39.525Z",
-    "sourceLastModified": 1797756579525.9736
+    "timestamp": "2026-12-21T09:51:33.997Z",
+    "sourceLastModified": 1797846693997.7944
   },
   "gmail-login-problems-fix": {
     "title": "Gmail Login Problems Fix Now — Desktop & Mobile Recovery Today",
@@ -538,8 +538,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-login-problems-fix.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:46.485Z",
-    "sourceLastModified": 1797756586485.5598
+    "timestamp": "2026-12-21T09:51:42.169Z",
+    "sourceLastModified": 1797846702169.6482
   },
   "find-archived-emails-gmail": {
     "title": "Find Archived Emails in Gmail — Complete Step-by-Step Guide",
@@ -549,8 +549,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/find-archived-emails-gmail.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:33.894Z",
-    "sourceLastModified": 1797756573894.382
+    "timestamp": "2026-12-21T09:51:27.465Z",
+    "sourceLastModified": 1797846687465.8591
   },
   "gmail-recover-deleted-emails": {
     "title": "Recover Deleted Gmail Emails Fast - Complete Step-by-Step Guide",
@@ -560,8 +560,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-recover-deleted-emails.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:50.576Z",
-    "sourceLastModified": 1797756590576.3738
+    "timestamp": "2026-12-21T09:51:46.981Z",
+    "sourceLastModified": 1797846706981.6038
   },
   "gmail-app-mobile-productivity-tips": {
     "title": "Gmail App Tutorial 2025| Master Mobile Email & Boost Productivity",
@@ -571,8 +571,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-app-mobile-productivity-tips.html",
     "datePublished": "2025-09-04T00:00:00.000Z",
     "dateModified": "2025-09-04T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:36.405Z",
-    "sourceLastModified": 1797756576405.3862
+    "timestamp": "2026-12-21T09:51:30.393Z",
+    "sourceLastModified": 1797846690393.7935
   },
   "gmail-storage-cleanup-drive-mobile": {
     "title": "Gmail Storage Cleanup (2025 Guide) — Free Up Space on Gmail & Drive Fast",
@@ -582,8 +582,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-storage-cleanup-drive-mobile.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-08T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:53.424Z",
-    "sourceLastModified": 1797756593424.244
+    "timestamp": "2026-12-21T09:51:50.391Z",
+    "sourceLastModified": 1797846710391.5723
   },
   "gmail-block-spam-unwanted-emails": {
     "title": "Gmail Spam Block | Stop Unwanted Emails on Mobile & Desktop",
@@ -593,8 +593,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-block-spam-unwanted-emails.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:37.005Z",
-    "sourceLastModified": 1797756577005.3337
+    "timestamp": "2026-12-21T09:51:31.068Z",
+    "sourceLastModified": 1797846691068.7937
   },
   "gmail-google-workspace-integration": {
     "title": "Integrate Gmail with Google Workspace Apps — Get Started Now",
@@ -604,8 +604,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-google-workspace-integration.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:41.188Z",
-    "sourceLastModified": 1797756581188.9546
+    "timestamp": "2026-12-21T09:51:35.902Z",
+    "sourceLastModified": 1797846695902.7305
   },
   "gmail-labels-vs-folders": {
     "title": "Master Gmail Labels vs Categories vs Folders — Organize Now",
@@ -615,8 +615,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-labels-vs-folders.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-09T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:45.062Z",
-    "sourceLastModified": 1797756585062.8533
+    "timestamp": "2026-12-21T09:51:40.480Z",
+    "sourceLastModified": 1797846700480.6633
   },
   "google-workspace-email-setup": {
     "title": "Get Google Workspace Email: Set Up Gmail for Business Today",
@@ -626,8 +626,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/google-workspace-email-setup.html",
     "datePublished": "2025-09-01T00:00:00.000Z",
     "dateModified": "2025-09-01T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:03.544Z",
-    "sourceLastModified": 1797756603544.7349
+    "timestamp": "2026-12-21T09:52:01.757Z",
+    "sourceLastModified": 1797846721757.4678
   },
   "gmail-search-operators-guide": {
     "title": "Find Any Email Fast: Master Gmail Search Operators Now — 2025 Guide",
@@ -637,8 +637,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-search-operators-guide.html",
     "datePublished": "2025-09-02T00:00:00.000Z",
     "dateModified": "2025-09-02T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:51.662Z",
-    "sourceLastModified": 1797756591662.3245
+    "timestamp": "2026-12-21T09:51:48.211Z",
+    "sourceLastModified": 1797846708211.5925
   },
   "forward-emails-gmail-groups": {
     "title": "Forward Emails Automatically and Create Gmail Groups — Start Now",
@@ -648,8 +648,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/forward-emails-gmail-groups.html",
     "datePublished": "2025-09-02T00:00:00.000Z",
     "dateModified": "2025-09-02T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:34.730Z",
-    "sourceLastModified": 1797756574730.3835
+    "timestamp": "2026-12-21T09:51:28.437Z",
+    "sourceLastModified": 1797846688437.793
   },
   "manage-multiple-gmail-accounts": {
     "title": "Manage Gmail Accounts: Add Multiple Accounts on Android, iPhone & Desktop (2025 Guide)",
@@ -659,8 +659,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/manage-multiple-gmail-accounts.html",
     "datePublished": "2025-09-03T00:00:00.000Z",
     "dateModified": "2025-09-08T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:06.938Z",
-    "sourceLastModified": 1797756606938.5747
+    "timestamp": "2026-12-21T09:52:05.338Z",
+    "sourceLastModified": 1797846725338.4353
   },
   "inbox-zero-gmail-filters": {
     "title": "Become Inbox Zero: Use Gmail Filters to Auto-Sort & Label",
@@ -670,8 +670,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/inbox-zero-gmail-filters.html",
     "datePublished": "2025-09-03T00:00:00.000Z",
     "dateModified": "2025-09-03T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:50:04.901Z",
-    "sourceLastModified": 1797756604901.6697
+    "timestamp": "2026-12-21T09:52:03.148Z",
+    "sourceLastModified": 1797846723148.455
   },
   "gmail-templates-prewritten-emails": {
     "title": "Save Time Fast: Use Gmail Templates for Pre-Written Emails",
@@ -681,8 +681,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-templates-prewritten-emails.html",
     "datePublished": "2025-09-03T00:00:00.000Z",
     "dateModified": "2025-09-03T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:54.817Z",
-    "sourceLastModified": 1797756594817.1794
+    "timestamp": "2026-12-21T09:51:51.966Z",
+    "sourceLastModified": 1797846711966.5579
   },
   "gmail-undo-send-safety-window": {
     "title": "Set Gmail Undo Send Now: Choose Your Perfect Safety Window",
@@ -692,8 +692,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-undo-send-safety-window.html",
     "datePublished": "2025-09-03T00:00:00.000Z",
     "dateModified": "2025-09-03T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:57.690Z",
-    "sourceLastModified": 1797756597690.0466
+    "timestamp": "2026-12-21T09:51:55.167Z",
+    "sourceLastModified": 1797846715167.528
   },
   "customize-gmail-themes-layouts-inbox": {
     "title": "Customize Your Gmail Themes, Layout & Inbox|Complete Tutorial",
@@ -703,8 +703,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/customize-gmail-themes-layouts-inbox.html",
     "datePublished": "2025-09-05T00:00:00.000Z",
     "dateModified": "2025-09-05T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:29.226Z",
-    "sourceLastModified": 1797756569226.619
+    "timestamp": "2026-12-21T09:51:21.990Z",
+    "sourceLastModified": 1797846681990.8755
   },
   "gmail-confidential-mode-secure-messages": {
     "title": "Secure Sensitive Messages Now with Gmail Confidential Mode",
@@ -714,8 +714,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-confidential-mode-secure-messages.html",
     "datePublished": "2025-09-05T00:00:00.000Z",
     "dateModified": "2025-09-05T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:37.773Z",
-    "sourceLastModified": 1797756577773.031
+    "timestamp": "2026-12-21T09:51:31.958Z",
+    "sourceLastModified": 1797846691958.794
   },
   "enable-gmail-offline-mode": {
     "title": "Enable Gmail Offline Mode Now — Access Email Without Internet",
@@ -725,8 +725,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/enable-gmail-offline-mode.html",
     "datePublished": "2025-09-07T00:00:00.000Z",
     "dateModified": "2025-09-07T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:33.279Z",
-    "sourceLastModified": 1797756573279.381
+    "timestamp": "2026-12-21T09:51:26.773Z",
+    "sourceLastModified": 1797846686773.8828
   },
   "gmail-smart-compose.html\ngmail-offline-mode": {
     "title": "Enable Gmail Smart Compose Today — Write Emails Faster Now",
@@ -736,8 +736,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-smart-compose.html\ngmail-offline-mode.html",
     "datePublished": "2025-09-07T00:00:00.000Z",
     "dateModified": "2025-09-07T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:52.540Z",
-    "sourceLastModified": 1797756592540.2844
+    "timestamp": "2026-12-21T09:51:49.260Z",
+    "sourceLastModified": 1797846709260.5828
   },
   "gmail-export-backup.html\ngmail-priority-inbox": {
     "title": "Export & Backup Your Gmail Safely — Start Your Secure Backup Now",
@@ -747,8 +747,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-export-backup.html\ngmail-priority-inbox.html",
     "datePublished": "2025-09-07T00:00:00.000Z",
     "dateModified": "2025-09-07T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:40.394Z",
-    "sourceLastModified": 1797756580394.9636
+    "timestamp": "2026-12-21T09:51:35.003Z",
+    "sourceLastModified": 1797846695003.7947
   },
   "gmail-priority-inbox": {
     "title": "Gmail Priority Inbox — Highlight Important Emails and Act Faster",
@@ -758,8 +758,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-priority-inbox.html",
     "datePublished": "2025-09-07T00:00:00.000Z",
     "dateModified": "2025-09-07T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:49.347Z",
-    "sourceLastModified": 1797756589347.4297
+    "timestamp": "2026-12-21T09:51:45.518Z",
+    "sourceLastModified": 1797846705518.6172
   },
   "gmail-smart-compose.html gmail-offline-mode": {
     "title": "gmail smart compose.html gmail offline mode",
@@ -782,8 +782,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-is-down-now.html",
     "datePublished": "2025-09-12T00:00:00.000Z",
     "dateModified": "2025-09-12T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:44.346Z",
-    "sourceLastModified": 1797756584346.9187
+    "timestamp": "2026-12-21T09:51:39.641Z",
+    "sourceLastModified": 1797846699641.6711
   },
   "gmail-tabs-organize": {
     "title": "Master Gmail Tabs — Organize Promotions & Social Today",
@@ -793,8 +793,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-tabs-organize.html",
     "datePublished": "2025-09-16T00:00:00.000Z",
     "dateModified": "2025-09-16T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:54.155Z",
-    "sourceLastModified": 1797756594155.21
+    "timestamp": "2026-12-21T09:51:51.221Z",
+    "sourceLastModified": 1797846711221.5647
   },
   "gmail-track-sent-emails": {
     "title": "How to Track Sent Emails in Gmail — Start Tracking Opens Now",
@@ -804,8 +804,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-track-sent-emails.html",
     "datePublished": "2025-09-16T00:00:00.000Z",
     "dateModified": "2025-09-16T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:56.553Z",
-    "sourceLastModified": 1797756596553.099
+    "timestamp": "2026-12-21T09:51:53.896Z",
+    "sourceLastModified": 1797846713896.5398
   },
   "gmail-create-signature-with-images-links": {
     "title": "Create a Gmail Signature With Images & Links — Start Now",
@@ -815,8 +815,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-create-signature-with-images-links.html",
     "datePublished": "2025-09-16T00:00:00.000Z",
     "dateModified": "2025-09-16T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:38.396Z",
-    "sourceLastModified": 1797756578396.9863
+    "timestamp": "2026-12-21T09:51:32.696Z",
+    "sourceLastModified": 1797846692696.794
   },
   "gmail-outlook-migration": {
     "title": "Move from Outlook to Gmail — Start Your Migration Now",
@@ -826,8 +826,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-outlook-migration.html",
     "datePublished": "2025-09-18T00:00:00.000Z",
     "dateModified": "2025-09-18T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:48.075Z",
-    "sourceLastModified": 1797756588075.4875
+    "timestamp": "2026-12-21T09:51:44.013Z",
+    "sourceLastModified": 1797846704013.631
   },
   "gmail-promotions-tab-clean-inbox-guide": {
     "title": "Master Gmail Promotions & Social Tabs: Clean Your Inbox Today",
@@ -837,8 +837,8 @@ let postMetadata = {
     "canonical": "https://read.maxclickempire.com/posts/gmail-promotions-tab-clean-inbox-guide.html",
     "datePublished": "2025-10-14T00:00:00.000Z",
     "dateModified": "2025-10-14T00:00:00.000Z",
-    "timestamp": "2026-12-20T08:49:50.006Z",
-    "sourceLastModified": 1797756590006.3997
+    "timestamp": "2026-12-21T09:51:46.299Z",
+    "sourceLastModified": 1797846706299.61
   }
 };
 module.exports = { postMetadata };
